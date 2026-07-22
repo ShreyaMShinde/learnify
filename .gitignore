@@ -1,0 +1,22 @@
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+# Backend ignores
+backend/target/
+backend/uploads/
+backend/*.log
+backend/.env
+backend/src/main/resources/application-local.properties
+
+# General ignores
+.idea/
+.vscode/
+*.log
+.DS_Store
